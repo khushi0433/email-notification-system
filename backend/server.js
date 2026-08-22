@@ -231,7 +231,7 @@ app.use(errorHandler);
 // Start server
 const PORT = process.env.PORT || 5000;
 
-/*  app.listen(PORT, () => {
+const server = app.listen(PORT, () => {
   console.log(`
 ╔═══════════════════════════════════════════════════════╗
 ║                                                       ║
@@ -244,7 +244,8 @@ const PORT = process.env.PORT || 5000;
 ╚═══════════════════════════════════════════════════════╝
   `);
 });
-*/
+
+export { server };
 // Handle unhandled promise rejections
 process.on('unhandledRejection', (err, promise) => {
   console.error(`❌ Unhandled Rejection: ${err.message}`);
