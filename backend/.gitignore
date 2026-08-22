@@ -10,5 +10,3 @@ yarn-debug.log*
 dist/
 build/
 .env.example
-package-lock.json
-package.json
